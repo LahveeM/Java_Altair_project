@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/AltairProject.iml" filepath="$PROJECT_DIR$/AltairProject.iml" />
       <module fileurl="file://$PROJECT_DIR$/Altairpractise/Altairpractise.iml" filepath="$PROJECT_DIR$/Altairpractise/Altairpractise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Altairpractise/example/example.iml" filepath="$PROJECT_DIR$/Altairpractise/example/example.iml" />
     </modules>
   </component>
 </project>
